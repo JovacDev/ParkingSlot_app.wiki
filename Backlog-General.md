@@ -1,8 +1,8 @@
 ## Definició de les diferents especificacions que tindrà l'aplicació 📃 
 
-- #### Un login de l'aplicació
-- #### Verificació amb token
-- #### Password encriptades
+- #### Un login de l'aplicació ✅ 
+- #### Verificació amb token ✅ 
+- #### Password encriptades ✅ 
 - #### Integració de l'API de Google Maps
 - #### Creació de tots els camps que tindrà MongoDB
 - #### Fer un menú lateral per les diferents opcions.
