@@ -1,7 +1,7 @@
 # Backlog Sprint2
 
 ##  | Jonatan Valle | 20h
-- Millorar disseny pàgina login (2h)
+- Millorar disseny pàgina login (2h) ✅ 
 - Fer pàgina de registre (4h)
 - Donar funcionalitat a la pàgina de registre amb l'API (4h) 
 - Donar funcionalitat al token a l'hora de fer peticions a l'API (5h)
