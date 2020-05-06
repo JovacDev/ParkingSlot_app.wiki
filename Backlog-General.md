@@ -3,11 +3,11 @@
 - #### Un login de l'aplicació ✅ 
 - #### Verificació amb token ✅ 
 - #### Password encriptades ✅ 
-- #### Integració de l'API de Google Maps
+- #### Integració de l'API de Google Maps ✅ 
 - #### Creació de tots els camps que tindrà MongoDB
-- #### Fer un menú lateral per les diferents opcions.
+- #### Fer un menú lateral per les diferents opcions. ✅ 
 - #### Pàgina de configuració
-- #### Opció de logout.
+- #### Opció de logout. ✅ 
 - #### Pàgina d'informació / contacte
 - #### Pàgina per saber el funcionament de l'aplicació.
 - #### Poder registrar els punts al mapa com lliure o ocupat ( aquest desapareixeria ).
