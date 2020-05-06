@@ -14,8 +14,8 @@ Tots aquests aparcaments que veiem són d'usuaris que reporten que han deixat aq
 
 La manera de poder reportar els usuaris que has deixat lliure una plaça, és de la següent manera:
 - Primer has d'anar al lloc on tens aparcat el teu vehicle.
-    2. Una vegada allà obriràs l'aplicació i clicaràs en el mapa el lloc on et trobes o el lloc on està el teu vehicle.
-      (T'has de trobar a prop del teu vehicle o si no, no et deixarà reportar el lloc que has marcat).
-    3. Una vegada clicat et sortirà una petita pantalla on posarà si vols marcar aquest lloc com a plaça lliure i també
-      podràs seleccionar de quina mida és la plaça que deixaràs lliure.
-    4. Finalment li donaren a acceptar per guardar el punt i marcar aquest aparcament com a lliurat.l
+- Una vegada allà obriràs l'aplicació i clicaràs en el mapa el lloc on et trobes o el lloc on està el teu vehicle.
+  (T'has de trobar a prop del teu vehicle o si no, no et deixarà reportar el lloc que has marcat).
+- Una vegada clicat et sortirà una petita pantalla on posarà si vols marcar aquest lloc com a plaça lliure i també
+  podràs seleccionar de quina mida és la plaça que deixaràs lliure.
+- Finalment li donaren a acceptar per guardar el punt i marcar aquest aparcament com a lliurat.l
