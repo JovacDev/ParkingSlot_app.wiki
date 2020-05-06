@@ -1,4 +1,4 @@
-#Parking Slot
+# Parking Slot
 ### Descripció general de la aplicació
 
 Aquesta aplicació té com a objectiu donar a conèixer els diferents aparcaments lliures que hi ha a la zona.
@@ -11,7 +11,7 @@ Una vegada registrat, procedirà a iniciar sessió on seguidament trobarà el co
 
 Tots els aparcaments lliures que es poden observar al mapa corresponent, són d'usuaris que notifiquen l'acció, i que d'aquesta manera les persones poden trobar aparcament amb més facilitat. Tota persona amb compte registrat podrà notificar qualsevol acció.
 
-####Com es pot informar que s'ha deixat lliure una plaça?
+#### Com es pot informar que s'ha deixat lliure una plaça?
 
 - Dirigir-se a la plaça on està estacionat al teu vehicle i posteriorment obrir l'aplicació.
 - Obrir l'aplicació, a l'apartat del mapa i fer referència el punt on s'ubica el vehicle. 
