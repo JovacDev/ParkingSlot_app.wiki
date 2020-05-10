@@ -1,7 +1,7 @@
 # Backlog Sprint 3
 
 ##  | Jonatan Valle | 20h
-1. Fer pantalla d'opcions. (3h)
+1. Fer pantalla d'opcions. (3h) ✅ 
 2. Fer pantalla de perfil. (3h) ✅ 
 3. Investigar sobre com capturar events en google maps. (4h)
 4. Donar funcionalitat a google maps. (10h)
