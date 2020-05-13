@@ -1,7 +1,7 @@
 # Parking Slot
 ### Descripció general de la aplicació
 
-Aquesta aplicació té com a objectiu donar a conèixer els diferents aparcaments lliures que hi ha a la zona.
+Aquesta aplicació té com a objectiu donar a conèixer els diferents aparcaments lliures que hi ha a la zona. Això fa referència a aparcaments que es troben per al carrer, en cap moment es tracta d'un pàrquing privat.
 
 ### Experiencia del usuari
 
