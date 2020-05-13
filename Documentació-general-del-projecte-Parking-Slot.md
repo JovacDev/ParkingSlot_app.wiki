@@ -2,7 +2,7 @@
 - El que ens impulsa a fer aquest projecte principalment, és que hem observat des de diferents situacions personals (obtenció i procés del carnet de conduir), que a les nostres zones hi ha molt poc aparcament, per aquesta raó volem crear  aquesta aplicació, que amb la participació de la gent, faciliti informació de quan un aparcament gratuït ha sigut ocupat o lliurat.
 
 # Descripció del projecte 📄 
-- La nostra aplicació tindrà com a objectiu poder facilitar la recerca d'aparcament en el moment i al lloc on et trobis. Un cop s'obri l'aplicació, es podrà obtenir informació i veure un mapa en el qual estarà representat per punts els aparcaments lliures i gratuïts, acompanyats per una petita informació que es podrà observar i saber quants minuts fa que s'ha notificat que aquest aparcament ha sigut lliure.
+- La nostra aplicació tindrà com a objectiu poder facilitar la recerca d'aparcament en el moment i al lloc on et trobis. Un cop s'obri l'aplicació, es podrà obtenir informació i veure un mapa en el qual estarà representat per punts els aparcaments lliures del carrer, acompanyats per una petita informació que es podrà observar i saber quants minuts fa que s'ha notificat que aquest aparcament ha sigut lliure.
 
 - La persona és el punt principal d'activació de l'aplicació, ja que el mateix propietari del cotxe que ha deixat lliure la plaça d'aparcament que ocupava, és l'encarregat de donar l'avís a l'aplicació conforme la plaça ja es lliure, i d'aquesta manera, seguidament l'aplicació podrà notificar a la resta de persones la disponibilitat de les places lliures. Així doncs, es facilita a les persones poder trobar un lloc disponible per aparcar sense una demora de temps.
 
