@@ -14,7 +14,7 @@ Tots els aparcaments lliures que es poden observar al mapa corresponent, són d'
 #### Com es pot informar que s'ha deixat lliure una plaça?
 
 - Dirigir-se a la plaça on està estacionat al teu vehicle i posteriorment obrir l'aplicació.
-- Obrir l'aplicació, a l'apartat del mapa i fer referència el punt on s'ubica el vehicle. 
+- Una vegada oberta l'aplicació, anar l'apartat del mapa i fer referència el punt on s'ubica el vehicle. 
 - A continuació, després de fer referència el punt d'ubicació, s'obrirà una pantalla on es donarà l'opció de notificar que
   la plaça és lliure i les seves dimensions.
 - Per guardar l'acció i finalitzar, s'haurà de clicar a l'apartat d'acceptar, i seguidament l'aplicació procedirà a 
