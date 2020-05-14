@@ -6,7 +6,7 @@
 3. Fer que l'usuari pugui posar una plaça com ocupada. (4h) (Això faria que el marcador desaparegui)
 4. Resoldre errors que han anat sortint: (10h)
     - Detectar quan s'acciona el teclat del dispositiu mòbil. (Perquè a les pantalles petites a l'hora d'escriure en el
-      login o register, el teclat se superposa en l'input de l'email o contrasenya i no veus que escrius.
+      login o register, el teclat se superposa en l'input de l'email o contrasenya i no veus que escrius. ✔️ 
     - Trobar el mode de tenir un variable permanent per pàgines.
     - La icona de l'app, no surt en tots els dispositius mòbils.
     - Resoldre conflictes amb el SpashScreen. (No he sigut capaç de posar un SplashScreen a l'aplicació).
