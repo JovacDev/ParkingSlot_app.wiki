@@ -9,5 +9,6 @@
       login o register, el teclat se superposa en l'input de l'email o contrasenya i no veus que escrius. ✔️ 
     - Trobar el mode de tenir un variable permanent per pàgines. ✔️ 
     - La icona de l'app, no surt en tots els dispositius mòbils. ✔️ 
+    - Entrar con nombre de usuario en vez de con el email. ✔️ 
     - Resoldre conflictes amb el SpashScreen. (No he sigut capaç de posar un SplashScreen a l'aplicació).
     - Publicar en la Play Store.
