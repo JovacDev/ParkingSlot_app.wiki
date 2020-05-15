@@ -7,7 +7,7 @@
 4. Resoldre errors que han anat sortint: (10h)
     - Detectar quan s'acciona el teclat del dispositiu mòbil. (Perquè a les pantalles petites a l'hora d'escriure en el
       login o register, el teclat se superposa en l'input de l'email o contrasenya i no veus que escrius. ✔️ 
-    - Trobar el mode de tenir un variable permanent per pàgines.
-    - La icona de l'app, no surt en tots els dispositius mòbils.
+    - Trobar el mode de tenir un variable permanent per pàgines. ✔️ 
+    - La icona de l'app, no surt en tots els dispositius mòbils. ✔️ 
     - Resoldre conflictes amb el SpashScreen. (No he sigut capaç de posar un SplashScreen a l'aplicació).
     - Publicar en la Play Store.
