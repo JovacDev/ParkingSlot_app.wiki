@@ -27,6 +27,11 @@ Per últim, remarcar que volem seguir treballant i descobrint el funcionament d'
 
 - Per finalitzar, utilitzarem Nodejs i Express per crear la nostre api, ja que coneixem el seu funcionament per la creació de l'antic projecte, i se'ns fa més còmode a l'hora de crear-la i utilitzar-la. La desplegarem sobre Heroku, per profunditzar més en el seu funcionament i per ser gratuït. Cal remarcar, que prèviament s'ha realitzat una petita recerca sobre AWS que és Amazon Web Services, però hem vist que era una mica complicat i hi havia moltes restriccions.
 
+## Base de dades
+#### Inicialment necessitarem això, però a mesura que avanci el projecte veurem si necessitem mes col·leccions
+
+![](https://i.ibb.co/FsgfpJ7/Estructura-base-de-dades.png)
+
 # Wireframes 📱 
 
 - #### En proces
