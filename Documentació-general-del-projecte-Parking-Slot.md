@@ -1,5 +1,5 @@
 # Motivació 💡 
-- El que ens impulsa a fer aquest projecte principalment, és que hem observat des de diferents situacions personals (obtenció i procés del carnet de conduir), que a les nostres zones hi ha molt poc aparcament, per aquesta raó volem crear  aquesta aplicació, que amb la participació de la gent, faciliti informació de quan un aparcament gratuït ha sigut ocupat o lliurat.
+- El que ens impulsa a fer aquest projecte principalment, és que hem observat des de diferents situacions personals (obtenció i procés del carnet de conduir), que a les nostres zones hi ha molt poc aparcament, per aquesta raó volem crear  aquesta aplicació, que amb la participació de la gent, faciliti informació de quan un aparcament del carrer ha sigut lliurat.
 
 # Descripció del projecte 📄 
 - La nostra aplicació tindrà com a objectiu poder facilitar la recerca d'aparcament en el moment i al lloc on et trobis. Un cop s'obri l'aplicació, es podrà obtenir informació i veure un mapa en el qual estarà representat per punts els aparcaments lliures del carrer, acompanyats per una petita informació que es podrà observar i saber quants minuts fa que s'ha notificat que aquest aparcament ha sigut lliure.
