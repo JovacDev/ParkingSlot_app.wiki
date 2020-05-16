@@ -11,4 +11,4 @@
     - La icona de l'app, no surt en tots els dispositius mòbils. ✔️ 
     - Entrar con nombre de usuario en vez de con el email. ✔️ 
     - Resoldre conflictes amb el SplashScreen. (No he sigut capaç de posar un SplashScreen a l'aplicació).
-    - Publicar en la Play Store.
+    - Publicar en la Play Store. ❌ ( S'ha de pagar 25$ per el registre de l'app )
