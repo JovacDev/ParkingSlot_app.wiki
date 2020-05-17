@@ -23,17 +23,17 @@
 
 ### Android 
 - SplashScreen
-    - Va ser una mica dificultós trobar la manera de configurar l'arxiu config.xml que és el que iònic compila per crear
+    - Va ser una mica dificultós trobar la manera de configurar l'arxiu config.xml que és el que Ionic compila per crear
       totes les opcions i definicions per a Android.
       L'arxiu config.xml és com si fos el manifest d'Android studio. Però
       una mica dificultós d'entendre, ja que per internet cadascun feia les coses de manera diferent. La documentació
-      de ionic no em va servir de molt i finalment vaig recórrer a la documentació de Cordova, ja que el framework de 
-      ionic
+      de Ionic no em va servir de molt i finalment vaig recórrer a la documentació de Cordova, ja que el framework de 
+      Ionic
       està basat en ell. I aquí vaig trobar tot el que em va fer falta per poder modificar aquest arxiu correctament.
 
 - CSS a l'hora de compilar per a Android
     - Quan vaig compilar per a Android, el CSS que jo veia al navegador no era el mateix que vaig veure al meu dispositiu
-      Android. Vaig haver d'anar modificant i veure diferents configuracions que té creat ionic per defecte per veure
+      Android. Vaig haver d'anar modificant i veure diferents configuracions que té creat Ionic per defecte per veure
       com solucionar aquest problema.
 
 - Teclat del dispositiu Android
@@ -45,4 +45,28 @@
       alguna part de la meva pantalla. Així d'aquesta manera els inputs pujaven cap a dalt i podries veure el que 
       escrivies
 
+### Mongo
+- Data dels documents
+    - A l'hora de passar la data a la base de dades de Mongo, Mongo em posava la data 2 hores abans. És a dir, si eren les 
+      22:00 ell m'ho posava a les 20:00. Per solucionar això, vaig veure que Mongo porta per defecte el timezone UTC i ho 
+      havia de posar a l'hora local del dispositiu.
 
+- Actualitzar dades
+    - Per actualitzar dades, com per exemple a la pantalla perfil. Volia que hi hagués llibertat per modificar únicament 
+      l'usuari i correu o si no modificar-ho tot, com l'usuari, correu i contrasenya. Però clar si a Mongo li passo una 
+      variable buida, ell agafa i a la base de dades ho posa nul·la. Per solucionar això vaig posar unes condicions, 
+      aquestes condicions feien que depenen dels camps omplerts a la pantalla perfils, passes a Mongo un JSON o un altre. 
+      Així d'aquesta manera ell rep únicament els camps que s'han de modificar i no rep cap camp buit.
+
+### Ionic
+- Com fer les diferents peticiones a la base de dades
+    - Aquí els problemes que vaig tenir és únicament l'estructura per fer la petició a l'API.
+
+- Components de Ionic
+    - Alguns components em va suposar una certa dificultat, perquè la documentació de Ionic a vegades no hi era molt 
+      clara.
+
+- Variables CSS de Ionic
+    - Ionic per defecte et porta un arxiu amb variables com d'entorn però de CSS i ja té un CSS creat per a les diferents 
+      plataformes i fins a mides per píxels. Va ser una mica complicat entendre com funcionava aquest arxiu i veure 
+      realment a què part del codi feia referència aquest CSS
