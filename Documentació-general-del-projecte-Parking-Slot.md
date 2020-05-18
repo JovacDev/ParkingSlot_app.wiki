@@ -29,7 +29,7 @@ Per últim, remarcar que volem seguir treballant i descobrint el funcionament d'
 
 # Base de dades 💾 
 
-![](https://i.ibb.co/FsgfpJ7/Estructura-base-de-dades.png)
+![](https://i.ibb.co/zGfgNZg/Estructura-base-de-dades.png)
 
 # Wireframes 📱 
 
