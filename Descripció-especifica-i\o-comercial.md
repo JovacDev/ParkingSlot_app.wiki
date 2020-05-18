@@ -34,6 +34,8 @@ L'usuari a l'obrir l'aplicació primerament haurà d'iniciar sessió. En el cas 
 
 Una vegada registrat, procedirà a iniciar sessió on seguidament trobarà el contingut de l'aplicació en qüestió. Aquesta, està formada per un mapa procedent de Google Maps, on es podrà obtenir informació sobre els aparcaments que estan lliures a la zona. A continuació es podrà observar informació més detallada sobre l'aparcament; quants minuts fa que és lliure, i de quines dimensions és, per segons quins vehicles.
 
+El vehicle de color blau verdós és la teva posició actual, per actualitzar la teva posició.
+
 Tots els aparcaments lliures que es poden observar al mapa corresponent, són d'usuaris que notifiquen l'acció, i que d'aquesta manera les persones poden trobar aparcament amb més facilitat. Tota persona amb compte registrat podrà notificar qualsevol acció.
 
 #### Com es pot veure les places lliures i la seva informacio?
