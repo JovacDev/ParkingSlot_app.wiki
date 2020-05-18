@@ -21,6 +21,16 @@
       justament a sota li has d'assignar aquest esdeveniment. Si tu l'assignaves l'esdeveniment al marcador quan el 
       marcador ja s'havia creat, això feia que en donar-li clic no fes res.
 
+- Posar un botó la ventana que surt en el marcador
+    - Aquest ha sigut un problema que m'ha portat molt mal de cap. Ja que no era capaç de posar un botó en aquesta petita 
+      finestra que surt amb la informació de la plaça. Tot això venia perquè aquesta finestra és de Google Maps API i per 
+      ferla utilitzar amb els meus components de Ionic, em va resultar molt dificultós. Finalment ho vaig aconseguir amb 
+      el DOM, havia d'anar agafant tots els components que jo volia del DOM, fora del mètode de Google API que omplia el 
+      contingut de la finestra del marcador i vaig d'anar omplint tots els components per després ficar-ho tot de cop fins 
+      de la finestra. Si ho feia directament i anava concatenant etiquetes amb el +, el botó no funcionava, encara que la 
+      informació sortia correctament. Finalment vaig poder donar-li un esdeveniment aquest botó per poder ocupar la plaça.
+
+
 ### Android 
 - SplashScreen
     - Va ser una mica dificultós trobar la manera de configurar l'arxiu config.xml que és el que Ionic compila per crear
