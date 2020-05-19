@@ -1,8 +1,8 @@
-## Vídeo demo
+## Vídeo demo 📹 
 
-## APK
+## APK 📱 
 
-## Pauta presentació
+## Pauta presentació 📋 
 
 1. Fer una petita explicació de l'objectiu de l'aplicació i funcionament.
 2. Tenir el dispositiu mòbil reproduït a la pantalla de l'ordinador (Així ho veuran tot des d'un mòbil real i no des del navegador)
@@ -24,3 +24,5 @@
 14. Mostrar i explicar finestra opcions.
 15. Eliminar compte
 15. Tancar sessió per veure com el compte està esborrat.
+
+## Preguntes ❓ 
