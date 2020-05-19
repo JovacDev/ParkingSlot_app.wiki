@@ -11,7 +11,7 @@
 5. És veure el SplashScreen que he creat.
 6. Passar directament a la pantalla d'inici de sessió, explicar el funcionament de la pantalla. Intentar iniciar sessió amb l'usuari que registraré després. (Explicar la detecció del event del teclat )
 7. Anirem a la pantalla registre polsant el botó registre, explicarem funcionament i registrarem un usuari nou
-8. Una vegada registrat ens tornara a la pantalla d'iniciar sessió i iniciarem sessió.
+8. Una vegada registrat ens tornara a la pantalla d'iniciar sessió i iniciarem sessió. (Permitir permisos de ubicació. ja sigui sempre o unicament quan l'aplicació es troba activa).
 9. Sortirà els diàlegs d'una breu explicació del funcionament de l'aplicació.
 10. Una vegada llegit tot, ja tindrem tots els punts dels diferents aparcaments lliures al mapa. (Això si, hi ha aparcaments lliures i si es troben a la zona de la ubicació actual).
 11. Explicar funcionament mapa.
