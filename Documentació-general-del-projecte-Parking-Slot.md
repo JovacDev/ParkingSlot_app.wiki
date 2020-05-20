@@ -18,14 +18,14 @@
 
 - Per una banda, en l'antic projecte es va utilitzar diferentes tecnologies, en el que vam poder observar i interioritzar el seu funcionament, i aquest fet ens ha impulsat i ajudat en la creació del projecte actual.
 
-- Per altra banda per la creació d'aquest projecte, primerament hem realitzat una recerca, en la qual hem pogut observar que hi ha un Framework de cordova molt avançat, el qual és Ionic, que treballa amb angular i el codi s'escriu en Typescript que és molt més senzill que Javascript.
+- Per altra banda per la creació d'aquest projecte, primerament he realitzat una recerca, en la qual he pogut observar que hi ha un Framework de cordova molt avançat, el qual és Ionic, que treballa amb angular i el codi s'escriu en Typescript que és molt més senzill que Javascript.
 
 - Una de les altres raons és perquè amb Ionic, es pot desplegar l'aplicació tant a IOS com a Android.
 Per últim, remarcar que volem seguir treballant i descobrint el funcionament d'aquest Framework i així poder innovar en noves tecnologies.
 
-- La base de dades que utilitzarem s'era MongoDB, ja que vam utilitzar-la en l'anterior projecte i ens va agradar programar sobre una base de dades no relacional. Esmentar també que ens agradaria profunditzar una mica més per augmentar el nostre coneixement i aprenentatge.
+- La base de dades que utilitzare s'era MongoDB, ja que vam utilitzar-la en l'anterior projecte i ens va agradar programar sobre una base de dades no relacional. Esmentar també que ens agradaria profunditzar una mica més per augmentar el nostre coneixement i aprenentatge.
 
-- Per finalitzar, utilitzarem Nodejs i Express per crear la nostre api, ja que coneixem el seu funcionament per la creació de l'antic projecte, i se'ns fa més còmode a l'hora de crear-la i utilitzar-la. La desplegarem sobre Heroku, per profunditzar més en el seu funcionament i per ser gratuït. Cal remarcar, que prèviament s'ha realitzat una petita recerca sobre AWS que és Amazon Web Services, però hem vist que era una mica complicat i hi havia moltes restriccions.
+- Per finalitzar, utilitzare Nodejs i Express per crear la nostre api, ja que coneixem el seu funcionament per la creació de l'antic projecte, i se'ns fa més còmode a l'hora de crear-la i utilitzar-la. La desplegarem sobre Heroku, per profunditzar més en el seu funcionament i per ser gratuït. Cal remarcar, que prèviament s'ha realitzat una petita recerca sobre AWS que és Amazon Web Services, però hem vist que era una mica complicat i hi havia moltes restriccions.
 
 # Base de dades 💾 
 
