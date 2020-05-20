@@ -33,5 +33,7 @@ https://github.com/HeraWer/ParkingSlot_app/releases/tag/1.0.0
 
 ## Preguntes ❓ 
 
-1. Mirar datas para internaciolizar.
-2. Mirar de posar l'aplicació en horizontal.
+1. Mirar datas per fer l'app internacional.
+2. Mirar de posar l'aplicació en horizontal i que es vegi be.
+3. Botons back android.
+4. Fer que un usuari pugui restaurar el seu compte.
