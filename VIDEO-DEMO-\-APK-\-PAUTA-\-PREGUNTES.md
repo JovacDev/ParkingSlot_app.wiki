@@ -37,3 +37,4 @@ https://github.com/HeraWer/ParkingSlot_app/releases/tag/1.0.0
 2. Mirar de posar l'aplicació en horizontal i que es vegi be.
 3. Botons back android.
 4. Fer que un usuari pugui restaurar el seu compte.
+5.Capturar el Gmail de l'usuari a l'hora d'entrar a la finestra d'ajuda per enviar el correu.
