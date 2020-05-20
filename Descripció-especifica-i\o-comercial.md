@@ -3,11 +3,11 @@
 
 Aquesta aplicació té com a objectiu donar a conèixer els diferents aparcaments lliures que hi ha a la zona. Això fa referència a aparcaments que es troben per al carrer, en cap moment es tracta d'un pàrquing privat.
 
-Aquesta aplicació s'ha creat per fer una comunitat, aquesta comunitat que son els usuaris, son el reponsables de notificar que deixen un aparcament lliure a l'hora d'agafar el seu vehicle. Aquest aparcaments quan es notifiquen, es poden marcar com ocupats, si ningu ho fa o el aparcament es ocupat per un altre vehicle que no tingues l'aplicació aquesta marca s'elimina als 20 minuts desde que s'ha realizat la notificació d'aparcament lliure. He seleccionat el temps de 20 minutos perque per norma, en un zona concurrida els pocs aparcaments que puguin sortir s'ocuben molt rapid i quasi totes les localitats no hi sol averi aparcaments ja que hi ha molts vehicles.
+Aquesta aplicació s'ha creat per fer una comunitat, aquesta comunitat que són els usuaris, son el reponsables de notificar que deixen un aparcament lliure a l'hora d'agafar el seu vehicle. Aquest aparcaments quan es notifiquen, es poden marcar com ocupats, si ningu ho fa o el aparcament es ocupat per un altre vehicle que no tingues l'aplicació aquesta marca s'elimina als 20 minuts desde que s'ha realizat la notificació d'aparcament lliure. He seleccionat el temps de 20 minuts perque per norma, en un zona concurrida els pocs aparcaments que puguin sortir s'ocupen molt rapid i quasi totes les localitats no hi sol averi aparcaments ja que hi ha molts vehicles.
 
 #### Actualizacions de futur ♻️ 
 - Per un futur havia pensat premiar a totes aquestes persones que fan una bona obra a l'aplicació a l'hora de notificar 
-  sempre els aparcaments que deixen lliure. La idea és crear un sistema de punts, on aniràs guanya'n punts per bescanviar 
+  sempre els aparcaments que deixen lliure. La idea és crear un sistema de punts, on aniràs guanyant punts per bescanviar 
   en coses estètiques de l'aplicació, com un avatar personalitzat, poder canviar la icona que marca la teva posició en el 
   mapa, etc. També amb les bones accions aniràs pujant de nivell i tindràs com títols que veurien les altres.
 
