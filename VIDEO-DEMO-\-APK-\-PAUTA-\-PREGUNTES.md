@@ -4,6 +4,10 @@ https://youtu.be/V5k5ArKIx70
 
 ## APK 📱 
 
+La trobareu en el següent enllaç, amb el nom parkingslots.apk
+
+https://github.com/HeraWer/ParkingSlot_app/releases/tag/1.0.0
+
 ## Pauta presentació 📋 
 
 1. Fer una petita explicació de l'objectiu de l'aplicació i funcionament.
