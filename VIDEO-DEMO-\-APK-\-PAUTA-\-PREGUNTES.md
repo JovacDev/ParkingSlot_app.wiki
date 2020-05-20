@@ -32,3 +32,6 @@ https://github.com/HeraWer/ParkingSlot_app/releases/tag/1.0.0
 15. Tancar sessió per veure com el compte està esborrat.
 
 ## Preguntes ❓ 
+
+1. Mirar datas para internaciolizar.
+2. Mirar de posar l'aplicació en horizontal.
