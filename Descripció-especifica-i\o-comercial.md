@@ -13,7 +13,7 @@ Aquesta aplicació s'ha creat per fer una comunitat, aquesta comunitat que són 
 
 - Per altra banda, he rebut molt de feedback per part de la meva família i una millora que m'agradés investigar i veure si 
   es pot fer. És que ara mateix, quasi tots els cotxes compten amb Bluetooth i amb això voldria fer que el teu mòbil, quan 
-  et connectes al cotxe agafes la teva posició actual. Després per saber si realment has agafat el cotxe, amb el mesurador
+  et connectes al cotxe agafes la teva posició actual. Després per saber si realment has agafat el cotxe, amb el instrument de mesura
   de velocitat que tenen els mòbils podria saber si vas en cotxe o simplement has anat a buscar algun objecte o alguna 
   cosa 
   al vehicle, així doncs si arribes a certa velocitat, vol dir que has tret el cotxe i amb la ubicació que ha agafat al 
