@@ -29,6 +29,7 @@ Per últim, remarcar que volem seguir treballant i descobrint el funcionament d'
 
 # Base de dades 💾 
 - Passwords encriptades
+
 ![](https://i.ibb.co/zGfgNZg/Estructura-base-de-dades.png)
 
 # Wireframes 📱 
